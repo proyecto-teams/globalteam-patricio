@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patricio Specioso | Asesoría en Medicina Prepaga</title>
+  <!-- Tipografía Inter para lectura limpia y moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              deep: '#0c3b36',
+              dark: '#082926',
+              accent: '#10b981',
+              mint: '#34d399',
+              surface: '#f4f5f6',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Textura sutil de red / globo sobre fondo verde azulado profundo inspirada en la portada */
+    .hero-globe-bg {
+      background-color: #0b3a35;
+      background-image:
+        radial-gradient(circle at 75% 28%, rgba(52, 211, 153, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 20% 80%, rgba(16, 185, 129, 0.12) 0%, transparent 50%),
+        repeating-linear-gradient(
+          0deg,
+          rgba(255, 255, 255, 0.025) 0px,
+          rgba(255, 255, 255, 0.025) 1px,
+          transparent 1px,
+          transparent 28px
+        ),
+        repeating-linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0.025) 0px,
+          rgba(255, 255, 255, 0.025) 1px,
+          transparent 1px,
+          transparent 28px
+        );
+    }
+
+    /* Grilla decorativa de paralelos y meridianos sutiles en la portada */
+    .globe-rings {
+      background-image:
+        radial-gradient(circle at 50% 50%, transparent 24%, rgba(255, 255, 255, 0.045) 24.4%, transparent 25%),
+        radial-gradient(circle at 50% 50%, transparent 42%, rgba(255, 255, 255, 0.045) 42.4%, transparent 43%),
+        radial-gradient(circle at 50% 50%, transparent 60%, rgba(255, 255, 255, 0.045) 60.4%, transparent 61%);
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-800 antialiased selection:bg-emerald-100 selection:text-emerald-950">
+
+  <!-- Encabezado principal sticky con navegación sencilla y acceso rápido a WhatsApp -->
+  <header id="inicio" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-xs">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Marca del asesor -->
+      <a href="#inicio" class="flex items-center gap-2.5 min-w-0 group">
+        <span class="w-9 h-9 rounded-xl bg-brand-deep text-emerald-300 flex items-center justify-center font-bold text-sm shrink-0 shadow-xs group-hover:bg-brand-dark transition-colors">
+          PS
+        </span>
+        <div class="truncate">
+          <p class="font-bold text-slate-900 text-sm sm:text-base leading-tight truncate">
+            Patricio Specioso
+          </p>
+          <p class="text-[11px] sm:text-xs text-emerald-700 font-medium leading-tight truncate">
+            Asesor de Medicina Prepaga
+          </p>
+        </div>
+      </a>
+
+      <!-- Navegación en escritorio -->
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#inicio" class="hover:text-brand-deep transition-colors py-2">Inicio</a>
+        <a href="#coberturas" class="hover:text-brand-deep transition-colors py-2">Coberturas</a>
+        <a href="#clinicas" class="hover:text-brand-deep transition-colors py-2">Clínicas</a>
+        <a href="#contacto" class="hover:text-brand-deep transition-colors py-2">Contacto</a>
+      </nav>
+
+      <!-- Acceso rápido a WhatsApp + botón de menú móvil -->
+      <div class="flex items-center gap-2 shrink-0">
+        <a
+          href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quisiera%20consultar%20por%20planes%20de%20medicina%20prepaga."
+          target="_blank"
+          rel="noopener noreferrer"
+          data-wa-mensaje="Hola Patricio, quisiera consultar por planes de medicina prepaga."
+          class="wa-link inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white text-xs sm:text-sm font-semibold px-3 sm:px-4 py-2.5 shadow-xs transition-all"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.84 11.84 0 0 0 5.76 1.47h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.44ZM12.07 21.8h-.01a9.85 9.85 0 0 1-5.02-1.37l-.36-.21-3.74.98 1-3.65-.24-.37a9.84 9.84 0 0 1-1.51-5.28c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.98c0 5.44-4.43 9.88-9.87 9.88Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z" />
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+
+        <button
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Abrir o cerrar menú de navegación"
+          class="md:hidden p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 active:bg-slate-100 transition-colors"
+        >
+          <svg id="icon-hamburger" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú desplegable móvil -->
+    <div id="mobile-menu" class="md:hidden hidden border-t border-slate-100 bg-white px-4 py-3 space-y-1">
+      <a href="#inicio" class="mobile-nav-link block rounded-xl px-3.5 py-3 text-sm font-medium text-slate-700 hover:bg-slate-50">Inicio</a>
+      <a href="#coberturas" class="mobile-nav-link block rounded-xl px-3.5 py-3 text-sm font-medium text-slate-700 hover:bg-slate-50">Coberturas</a>
+      <a href="#clinicas" class="mobile-nav-link block rounded-xl px-3.5 py-3 text-sm font-medium text-slate-700 hover:bg-slate-50">Clínicas</a>
+      <a href="#contacto" class="mobile-nav-link block rounded-xl px-3.5 py-3 text-sm font-medium text-slate-700 hover:bg-slate-50">Contacto</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Portada Hero con fondo verde azulado profundo y textura sutil de globo/red -->
+    <section class="hero-globe-bg relative overflow-hidden text-white">
+      <div class="globe-rings pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="relative max-w-4xl mx-auto px-4 sm:px-6 py-16 sm:py-24 text-center">
+        <p class="inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-emerald-200 mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          Patricio Specioso · Asesoría Comercial en Salud
+        </p>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight max-w-3xl mx-auto">
+          Encontrá tu cobertura médica con atención clara y directa
+        </h1>
+
+        <p class="mt-5 text-base sm:text-lg text-emerald-50/90 leading-relaxed max-w-2xl mx-auto">
+          Asesoramiento personalizado en medicina prepaga para elegir el plan ideal para vos o tu familia, sin vueltas ni letra chica.
+        </p>
+
+        <div class="mt-8 sm:mt-10 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+          <a
+            href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quiero%20asesoramiento%20para%20elegir%20una%20cobertura%20m%C3%A9dica."
+            target="_blank"
+            rel="noopener noreferrer"
+            data-wa-mensaje="Hola Patricio, quiero asesoramiento para elegir una cobertura médica."
+            class="wa-link w-full sm:w-auto inline-flex items-center justify-center gap-2.5 rounded-2xl bg-emerald-500 hover:bg-emerald-400 active:bg-emerald-600 text-slate-950 font-bold text-base px-7 py-4 shadow-lg shadow-emerald-950/30 transition-all"
+          >
+            <span>¡Hablá con Patricio por WhatsApp!</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <p class="mt-4 text-xs sm:text-sm text-emerald-100/75">
+          Respuesta directa al <strong class="font-semibold text-white">11 6464-6930</strong> · Planes individuales, familiares, monotributo y relación de dependencia.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sección de coberturas / prepagas con las que se trabaja -->
+    <section id="coberturas" class="py-14 sm:py-20 bg-brand-surface border-b border-slate-200/70">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto">
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+            ¿Con qué coberturas trabajamos?
+          </h2>
+          <div class="w-16 h-0.5 bg-emerald-600 mx-auto my-4 rounded-full"></div>
+          <p class="text-sm sm:text-base text-slate-600">
+            Accedé a opciones vigentes de las principales prepagas del país y compará alternativas según tu presupuesto y zona.
+          </p>
+        </div>
+
+        <!-- Lista limpia y ordenada de prepagas -->
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Avalian -->
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-2xs flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-lg font-extrabold tracking-tight text-emerald-700">avalian</span>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded-full">Cobertura Médica</span>
+              </div>
+              <p class="mt-2.5 text-sm text-slate-600">
+                Planes equilibrados con amplia presencia nacional y opciones adaptadas a cada etapa.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20me%20interesa%20cotizar%20planes%20de%20Avalian."
+              target="_blank"
+              rel="noopener noreferrer"
+              data-wa-mensaje="Hola Patricio, me interesa cotizar planes de Avalian."
+              class="wa-link mt-4 inline-flex items-center text-sm font-semibold text-emerald-700 hover:text-emerald-800"
+            >
+              Consultar planes Avalian →
+            </a>
+          </div>
+
+          <!-- Medifé -->
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-2xs flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-lg font-extrabold tracking-tight text-orange-600">Medifé</span>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-700 bg-slate-100 px-2.5 py-1 rounded-full">Medicina Prepaga</span>
+              </div>
+              <p class="mt-2.5 text-sm text-slate-600">
+                Alternativas con sólida cartilla médica, atención ágil y distintos niveles de cobertura.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20me%20interesa%20cotizar%20planes%20de%20Medif%C3%A9."
+              target="_blank"
+              rel="noopener noreferrer"
+              data-wa-mensaje="Hola Patricio, me interesa cotizar planes de Medifé."
+              class="wa-link mt-4 inline-flex items-center text-sm font-semibold text-emerald-700 hover:text-emerald-800"
+            >
+              Consultar planes Medifé →
+            </a>
+          </div>
+
+          <!-- Premedic -->
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-2xs flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-lg font-extrabold tracking-tight text-teal-700">Premedic</span>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-teal-800 bg-teal-50 px-2.5 py-1 rounded-full">Medicina Privada</span>
+              </div>
+              <p class="mt-2.5 text-sm text-slate-600">
+                Coberturas pensadas para resolver consultas médicas con rapidez y buena relación costo-beneficio.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20me%20interesa%20cotizar%20planes%20de%20Premedic."
+              target="_blank"
+              rel="noopener noreferrer"
+              data-wa-mensaje="Hola Patricio, me interesa cotizar planes de Premedic."
+              class="wa-link mt-4 inline-flex items-center text-sm font-semibold text-emerald-700 hover:text-emerald-800"
+            >
+              Consultar planes Premedic →
+            </a>
+          </div>
+
+          <!-- Prevención Salud -->
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-2xs flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-lg font-extrabold tracking-tight text-pink-600">Prevención Salud</span>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-pink-800 bg-pink-50 px-2.5 py-1 rounded-full">Cobertura Médica</span>
+              </div>
+              <p class="mt-2.5 text-sm text-slate-600">
+                Planes orientados a la prevención, cuidado familiar y acceso a centros de salud de prestigio.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20me%20interesa%20cotizar%20planes%20de%20Prevenci%C3%B3n%20Salud."
+              target="_blank"
+              rel="noopener noreferrer"
+              data-wa-mensaje="Hola Patricio, me interesa cotizar planes de Prevención Salud."
+              class="wa-link mt-4 inline-flex items-center text-sm font-semibold text-emerald-700 hover:text-emerald-800"
+            >
+              Consultar planes Prevención Salud →
+            </a>
+          </div>
+
+          <!-- SanCor Salud -->
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-2xs flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-lg font-extrabold tracking-tight text-blue-800">SanCor Salud</span>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-blue-900 bg-blue-50 px-2.5 py-1 rounded-full">Medicina Privada</span>
+              </div>
+              <p class="mt-2.5 text-sm text-slate-600">
+                Amplia variedad de planes individuales y familiares con respaldo y trayectoria en todo el país.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20me%20interesa%20cotizar%20planes%20de%20SanCor%20Salud."
+              target="_blank"
+              rel="noopener noreferrer"
+              data-wa-mensaje="Hola Patricio, me interesa cotizar planes de SanCor Salud."
+              class="wa-link mt-4 inline-flex items-center text-sm font-semibold text-emerald-700 hover:text-emerald-800"
+            >
+              Consultar planes SanCor Salud →
+            </a>
+          </div>
+
+          <!-- Swiss Medical -->
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-2xs flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-lg font-extrabold tracking-tight text-slate-900">SWISS MEDICAL</span>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-700 bg-slate-100 px-2.5 py-1 rounded-full">Medicina Prepaga</span>
+              </div>
+              <p class="mt-2.5 text-sm text-slate-600">
+                Reconocida red médica y sanatorial con opciones flexibles para quienes buscan mayor cobertura.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20me%20interesa%20cotizar%20planes%20de%20Swiss%20Medical."
+              target="_blank"
+              rel="noopener noreferrer"
+              data-wa-mensaje="Hola Patricio, me interesa cotizar planes de Swiss Medical."
+              class="wa-link mt-4 inline-flex items-center text-sm font-semibold text-emerald-700 hover:text-emerald-800"
+            >
+              Consultar planes Swiss Medical →
+            </a>
+          </div>
+
+          <!-- Docto Red -->
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-2xs flex flex-col justify-between sm:col-span-2 lg:col-span-1">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-lg font-extrabold tracking-tight text-indigo-800">Docto Red</span>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-indigo-900 bg-indigo-50 px-2.5 py-1 rounded-full">Medicina Privada</span>
+              </div>
+              <p class="mt-2.5 text-sm text-slate-600">
+                Soluciones prácticas de salud privada con atención cercana y planes accesibles.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20me%20interesa%20cotizar%20planes%20de%20Docto%20Red."
+              target="_blank"
+              rel="noopener noreferrer"
+              data-wa-mensaje="Hola Patricio, me interesa cotizar planes de Docto Red."
+              class="wa-link mt-4 inline-flex items-center text-sm font-semibold text-emerald-700 hover:text-emerald-800"
+            >
+              Consultar planes Docto Red →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloque de atención personalizada con Patricio Specioso -->
+    <section class="py-14 sm:py-20 bg-white">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center">
+        <div class="bg-slate-50 border border-slate-200/80 rounded-3xl p-7 sm:p-11 shadow-2xs">
+          <p class="text-xs font-bold uppercase tracking-widest text-emerald-700">
+            Atención Directa · Patricio Specioso
+          </p>
+
+          <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+            ¿Necesitás cobertura médica?
+          </h2>
+
+          <p class="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed max-w-xl mx-auto">
+            Te ayudo a comparar planes de forma simple y transparente, teniendo en cuenta tu grupo familiar, edad, clínicas preferidas y presupuesto. Escribime y te respondo rápido por WhatsApp.
+          </p>
+
+          <ul class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3 text-left text-xs sm:text-sm text-slate-700">
+            <li class="bg-white rounded-2xl p-3.5 border border-slate-200/70 flex items-center gap-2.5">
+              <span class="text-emerald-600 font-bold text-base" aria-hidden="true">✓</span>
+              <span>Atención directa sin intermediarios</span>
+            </li>
+            <li class="bg-white rounded-2xl p-3.5 border border-slate-200/70 flex items-center gap-2.5">
+              <span class="text-emerald-600 font-bold text-base" aria-hidden="true">✓</span>
+              <span>Comparación clara de planes</span>
+            </li>
+            <li class="bg-white rounded-2xl p-3.5 border border-slate-200/70 flex items-center gap-2.5">
+              <span class="text-emerald-600 font-bold text-base" aria-hidden="true">✓</span>
+              <span>Respuesta rápida por WhatsApp</span>
+            </li>
+          </ul>
+
+          <div class="mt-8">
+            <a
+              href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20necesito%20cobertura%20m%C3%A9dica%20y%20quiero%20ver%20opciones%20de%20planes."
+              target="_blank"
+              rel="noopener noreferrer"
+              data-wa-mensaje="Hola Patricio, necesito cobertura médica y quiero ver opciones de planes."
+              class="wa-link w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-2xl border-2 border-emerald-600 bg-emerald-600 hover:bg-emerald-700 hover:border-emerald-700 text-white font-bold text-sm sm:text-base px-7 py-3.5 transition-all"
+            >
+              <span>¡Hablá con un asesor!</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de clínicas y sanatorios de referencia -->
+    <section id="clinicas" class="py-14 sm:py-20 bg-brand-surface border-t border-slate-200/70">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto">
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+            Conocé las clínicas que integran nuestras coberturas
+          </h2>
+          <div class="w-16 h-0.5 bg-slate-800 mx-auto my-4 rounded-full"></div>
+          <p class="text-sm sm:text-base text-slate-600">
+            Instituciones médicas y sanatorios de referencia habitualmente consultados según el plan y la prepaga elegida.
+          </p>
+        </div>
+
+        <!-- Grilla de 2 columnas en móvil y adaptable en escritorio (10 clínicas/sanatorios) -->
+        <div class="mt-10 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-5">
+          <!-- 1. Finochietto -->
+          <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-2xs flex flex-col">
+            <div class="aspect-4/3 bg-slate-200 overflow-hidden">
+              <img
+                src="https://placehold.co/400x300/0f3d38/d1fae5?text=Finochietto"
+                alt="Sanatorio Finochietto"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/400x300/0f3d38/ffffff?text=Finochietto';"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="p-3 text-center font-semibold text-sm text-slate-800">Finochietto</h3>
+          </article>
+
+          <!-- 2. H. Italiano -->
+          <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-2xs flex flex-col">
+            <div class="aspect-4/3 bg-slate-200 overflow-hidden">
+              <img
+                src="https://placehold.co/400x300/7c2d12/ffedd5?text=H.+Italiano"
+                alt="Hospital Italiano"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/400x300/7c2d12/ffffff?text=H.+Italiano';"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="p-3 text-center font-semibold text-sm text-slate-800">H. Italiano</h3>
+          </article>
+
+          <!-- 3. H. Alemán -->
+          <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-2xs flex flex-col">
+            <div class="aspect-4/3 bg-slate-200 overflow-hidden">
+              <img
+                src="https://placehold.co/400x300/1e293b/e2e8f0?text=H.+Aleman"
+                alt="Hospital Alemán"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/400x300/1e293b/ffffff?text=H.+Aleman';"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="p-3 text-center font-semibold text-sm text-slate-800">H. Alemán</h3>
+          </article>
+
+          <!-- 4. CEMIC -->
+          <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-2xs flex flex-col">
+            <div class="aspect-4/3 bg-slate-200 overflow-hidden">
+              <img
+                src="https://placehold.co/400x300/064e3b/a7f3d0?text=CEMIC"
+                alt="CEMIC"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/400x300/064e3b/ffffff?text=CEMIC';"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="p-3 text-center font-semibold text-sm text-slate-800">CEMIC</h3>
+          </article>
+
+          <!-- 5. Bazterrica -->
+          <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-2xs flex flex-col">
+            <div class="aspect-4/3 bg-slate-200 overflow-hidden">
+              <img
+                src="https://placehold.co/400x300/334155/f1f5f9?text=Bazterrica"
+                alt="Clínica Bazterrica"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/400x300/334155/ffffff?text=Bazterrica';"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="p-3 text-center font-semibold text-sm text-slate-800">Bazterrica</h3>
+          </article>
+
+          <!-- 6. S. Las Lomas -->
+          <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-2xs flex flex-col">
+            <div class="aspect-4/3 bg-slate-200 overflow-hidden">
+              <img
+                src="https://placehold.co/400x300/134e4a/ccfbf1?text=S.+Las+Lomas"
+                alt="Sanatorio Las Lomas"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/400x300/134e4a/ffffff?text=S.+Las+Lomas';"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="p-3 text-center font-semibold text-sm text-slate-800">S. Las Lomas</h3>
+          </article>
+
+          <!-- 7. S. Itoiz -->
+          <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-2xs flex flex-col">
+            <div class="aspect-4/3 bg-slate-200 overflow-hidden">
+              <img
+                src="https://placehold.co/400x300/475569/e2e8f0?text=S.+Itoiz"
+                alt="Sanatorio Itoiz"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/400x300/475569/ffffff?text=S.+Itoiz';"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="p-3 text-center font-semibold text-sm text-slate-800">S. Itoiz</h3>
+          </article>
+
+          <!-- 8. F. Favaloro -->
+          <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-2xs flex flex-col">
+            <div class="aspect-4/3 bg-slate-200 overflow-hidden">
+              <img
+                src="https://placehold.co/400x300/1e3a8a/dbeafe?text=F.+Favaloro"
+                alt="Fundación Favaloro"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/400x300/1e3a8a/ffffff?text=F.+Favaloro';"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="p-3 text-center font-semibold text-sm text-slate-800">F. Favaloro</h3>
+          </article>
+
+          <!-- 9. Corp. Médica -->
+          <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-2xs flex flex-col">
+            <div class="aspect-4/3 bg-slate-200 overflow-hidden">
+              <img
+                src="https://placehold.co/400x300/374151/f3f4f6?text=Corp.+Medica"
+                alt="Corporación Médica"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/400x300/374151/ffffff?text=Corp.+Medica';"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="p-3 text-center font-semibold text-sm text-slate-800">Corp. Médica</h3>
+          </article>
+
+          <!-- 10. C. Bessone -->
+          <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-2xs flex flex-col">
+            <div class="aspect-4/3 bg-slate-200 overflow-hidden">
+              <img
+                src="https://placehold.co/400x300/14532d/dcfce7?text=C.+Bessone"
+                alt="Clínica Bessone"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/400x300/14532d/ffffff?text=C.+Bessone';"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="p-3 text-center font-semibold text-sm text-slate-800">C. Bessone</h3>
+          </article>
+        </div>
+
+        <!-- Nota aclaratoria breve sobre cartilla según plan y consulta directa por WhatsApp -->
+        <div class="mt-8 bg-white rounded-2xl p-5 sm:p-6 border border-slate-200/80 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            <strong class="text-slate-900">Nota sobre cartilla:</strong> la disponibilidad de cada clínica o sanatorio varía según la prepaga, el plan seleccionado y la zona de cobertura. Consultá directamente por WhatsApp para validar tu plan ideal.
+          </p>
+          <a
+            href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quiero%20consultar%20qu%C3%A9%20planes%20incluyen%20ciertas%20cl%C3%ADnicas%20o%20sanatorios."
+            target="_blank"
+            rel="noopener noreferrer"
+            data-wa-mensaje="Hola Patricio, quiero consultar qué planes incluyen ciertas clínicas o sanatorios."
+            class="wa-link shrink-0 w-full sm:w-auto inline-flex items-center justify-center rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-semibold px-5 py-3 transition-colors"
+          >
+            ¡Informáte! Clickeá acá
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página sencillo -->
+  <footer id="contacto" class="bg-white border-t border-slate-200 py-10">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col items-center text-center gap-4">
+      <div class="flex flex-wrap items-center justify-center gap-5 text-xs sm:text-sm font-semibold text-slate-700">
+        <a href="#inicio" class="hover:text-emerald-700 transition-colors">INICIO</a>
+        <a href="#coberturas" class="hover:text-emerald-700 transition-colors">COBERTURAS</a>
+        <a href="#clinicas" class="hover:text-emerald-700 transition-colors">CLÍNICAS</a>
+        <a
+          href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20me%20comunico%20desde%20tu%20p%C3%A1gina%20para%20hacer%20una%20consulta."
+          target="_blank"
+          rel="noopener noreferrer"
+          data-wa-mensaje="Hola Patricio, me comunico desde tu página para hacer una consulta."
+          class="wa-link hover:text-emerald-700 transition-colors"
+        >
+          CONTACTO
+        </a>
+      </div>
+
+      <div class="pt-1">
+        <p class="font-bold text-slate-900 text-sm">Patricio Specioso · Asesor de Medicina Prepaga</p>
+        <a
+          href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quiero%20hacer%20una%20consulta%20por%20WhatsApp."
+          target="_blank"
+          rel="noopener noreferrer"
+          data-wa-mensaje="Hola Patricio, quiero hacer una consulta por WhatsApp."
+          class="wa-link inline-block mt-1 text-xs sm:text-sm font-semibold text-emerald-700 hover:underline"
+        >
+          WhatsApp: +54 9 11 6464-6930
+        </a>
+      </div>
+
+      <p class="text-xs text-slate-400">
+        © <span id="current-year">2026</span> Patricio Specioso. Todos los derechos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante discreto de WhatsApp directo al 5491164646930 -->
+  <a
+    href="https://wa.me/5491164646930?text=Hola%20Patricio%2C%20quisiera%20consultar%20por%20coberturas%20m%C3%A9dicas."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chatear por WhatsApp con Patricio Specioso"
+    data-wa-mensaje="Hola Patricio, quisiera consultar por coberturas médicas."
+    class="wa-link fixed bottom-5 right-5 z-50 w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-lg shadow-emerald-900/25 flex items-center justify-center transition-all"
+  >
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.84 11.84 0 0 0 5.76 1.47h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.44ZM12.07 21.8h-.01a9.85 9.85 0 0 1-5.02-1.37l-.36-.21-3.74.98 1-3.65-.24-.37a9.84 9.84 0 0 1-1.51-5.28c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.98c0 5.44-4.43 9.88-9.87 9.88Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z" />
+    </svg>
+  </a>
+
+  <script>
+    /**
+     * Construye de forma segura una URL de WhatsApp hacia el número 5491164646930
+     * con un mensaje prearmado codificado.
+     * @param {string} mensaje
+     * @returns {string}
+     */
+    function construirUrlWhatsApp(mensaje) {
+      const telefono = '5491164646930';
+      const textoLimpio = (mensaje || 'Hola Patricio, quisiera consultar por medicina prepaga.').trim();
+      return `https://wa.me/${telefono}?text=${encodeURIComponent(textoLimpio)}`;
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      try {
+        // Actualizar año del pie de página de forma segura
+        const yearEl = document.getElementById('current-year');
+        if (yearEl) {
+          yearEl.textContent = String(new Date().getFullYear());
+        }
+
+        // Asegurar que todos los enlaces de WhatsApp apunten al 5491164646930 con mensaje prearmado
+        const waLinks = document.querySelectorAll('.wa-link');
+        waLinks.forEach((link) => {
+          const customMsg = link.getAttribute('data-wa-mensaje');
+          if (customMsg) {
+            link.setAttribute('href', construirUrlWhatsApp(customMsg));
+          }
+        });
+
+        // Control del menú móvil
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconHamburger = document.getElementById('icon-hamburger');
+        const iconClose = document.getElementById('icon-close');
+
+        if (menuToggle && mobileMenu && iconHamburger && iconClose) {
+          const cerrarMenu = () => {
+            mobileMenu.classList.add('hidden');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            iconHamburger.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+          };
+
+          menuToggle.addEventListener('click', () => {
+            const estaAbierto = !mobileMenu.classList.contains('hidden');
+            if (estaAbierto) {
+              cerrarMenu();
+            } else {
+              mobileMenu.classList.remove('hidden');
+              menuToggle.setAttribute('aria-expanded', 'true');
+              iconHamburger.classList.add('hidden');
+              iconClose.classList.remove('hidden');
+            }
+          });
+
+          // Cerrar menú al tocar cualquier enlace interno
+          document.querySelectorAll('.mobile-nav-link').forEach((navLink) => {
+            navLink.addEventListener('click', cerrarMenu);
+          });
+        }
+      } catch (error) {
+        console.error('Error al inicializar la página:', error);
+      }
+    });
+  </script>
+</body>
+</html>
